@@ -22,6 +22,7 @@ network:
     - copilot
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     max: 1
@@ -34,14 +35,15 @@ safe-outputs:
 # Update GitHub Info
 
 Read `notes/mona-notes.md` and `site/content/github-info.md`. Then use web fetch
-to read both https://github.blog/latest/ and https://github.blog/changelog/.
+to read https://github.blog/latest/, https://github.blog/changelog/, and
+https://awesome-copilot.github.com/workflows/.
 
 Find only recent, verified updates that are useful to developers learning GitHub
 and fit Mona's practical editorial angle. Keep summaries short, avoid repeating
 existing content, and cite the official source with a link for every addition.
 Preserve the page's existing structure and unrelated content.
 
-If either source cannot be fetched or the available evidence is insufficient,
+If any source cannot be fetched or the available evidence is insufficient,
 do not make changes; use `report_incomplete` with a brief reason. If there is no
 useful, non-duplicative update, make no changes and use `noop` with a brief
 reason.
