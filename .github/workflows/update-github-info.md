@@ -12,6 +12,7 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
+model-routing: false
 tools:
   cli-proxy: false
   edit: true
@@ -26,7 +27,7 @@ network:
 safe-outputs:
   create-pull-request:
     max: 1
-    draft: false
+    draft: true
     reviewers: [mona]
     allowed-files:
       - site/content/github-info.md
